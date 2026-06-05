@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-header">
+        <h2>Create Account</h2>
+        <p>Join us today and get started</p>
+    </div>
+
+    <form id="registrationForm">
+
+        <input type="text" id="firstName" placeholder="First Name">
+        <small class="error"></small>
+
+        <input type="text" id="lastName" placeholder="Last Name">
+        <small class="error"></small>
+
+        <input type="text" id="nationality" placeholder="Nationality">
+        <small class="error"></small>
+
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+        <small class="error"></small>
+
+        <input type="email" id="email" placeholder="Email Address">
+        <small class="error"></small>
+
+        <div class="password-container">
+            <input type="password" id="password" placeholder="Password">
+            <button type="button" id="togglePassword">👁</button>
+        </div>
+        <small class="error"></small>
+
+        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+        <small class="error"></small>
+
+        <button type="submit" class="register-btn">
+            Register
+        </button>
+
+        <p id="successMessage"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
